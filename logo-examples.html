@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OsLeads.ai Logo Examples</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f0f0f0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #0F172A;
+        }
+
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .logo-card {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-display {
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .light-bg {
+            background: white;
+        }
+
+        .dark-bg {
+            background: #0F172A;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #2563EB 0%, #14B8A6 100%);
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo-text-light .osleads {
+            color: #0F172A;
+        }
+
+        .logo-text-light .ai {
+            color: #2563EB;
+        }
+
+        .logo-text-dark .osleads {
+            color: #FFFFFF;
+        }
+
+        .logo-text-dark .ai {
+            color: #14B8A6;
+        }
+
+        .logo-text-white .osleads,
+        .logo-text-white .ai {
+            color: white;
+        }
+
+        .logo-mono-dark {
+            color: #0F172A;
+        }
+
+        .logo-info {
+            background: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo-title {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: #0F172A;
+        }
+
+        .logo-desc {
+            font-size: 14px;
+            color: #64748B;
+        }
+
+        .download-section {
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            margin: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #1D4ED8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        .usage-guide {
+            margin-top: 60px;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .usage-guide h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #0F172A;
+        }
+
+        .usage-guide ul {
+            list-style-position: inside;
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        .usage-guide ul li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>OsLeads.ai Logo Variations</h1>
+
+        <div class="logo-grid">
+            <!-- Primary Logo -->
+            <div class="logo-card">
+                <div class="logo-display light-bg">
+                    <div class="logo logo-text-light">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                </div>
+                <div class="logo-info">
+                    <div class="logo-title">Primary Logo</div>
+                    <div class="logo-desc">Use on light backgrounds</div>
+                </div>
+            </div>
+
+            <!-- Dark Background Logo -->
+            <div class="logo-card">
+                <div class="logo-display dark-bg">
+                    <div class="logo logo-text-dark">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                </div>
+                <div class="logo-info">
+                    <div class="logo-title">Dark Background</div>
+                    <div class="logo-desc">Use on dark navy backgrounds</div>
+                </div>
+            </div>
+
+            <!-- Gradient Background Logo -->
+            <div class="logo-card">
+                <div class="logo-display gradient-bg">
+                    <div class="logo logo-text-white">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                </div>
+                <div class="logo-info">
+                    <div class="logo-title">Gradient Background</div>
+                    <div class="logo-desc">All white on gradients</div>
+                </div>
+            </div>
+
+            <!-- Monochrome Version -->
+            <div class="logo-card">
+                <div class="logo-display light-bg">
+                    <div class="logo logo-mono-dark">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                </div>
+                <div class="logo-info">
+                    <div class="logo-title">Monochrome</div>
+                    <div class="logo-desc">For print/professional docs</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="usage-guide">
+            <h2>Logo Usage Guidelines</h2>
+            <ul>
+                <li><strong>Clear Space:</strong> Maintain minimum padding equal to the height of "O" on all sides</li>
+                <li><strong>Minimum Size:</strong> Never scale below 120px width for digital, 1 inch for print</li>
+                <li><strong>Do NOT:</strong> Distort, rotate, or apply effects to the logo</li>
+                <li><strong>Do NOT:</strong> Change colors outside the defined palette</li>
+                <li><strong>Alignment:</strong> Always center or left-align, never right-align</li>
+                <li><strong>Background:</strong> Ensure sufficient contrast with any background</li>
+            </ul>
+        </div>
+
+        <div class="download-section">
+            <h2 style="margin-bottom: 24px; color: #0F172A;">Download Brand Assets</h2>
+            <a href="assets/osleads-logo-primary.svg" download class="download-btn">Download Primary Logo (SVG)</a>
+            <a href="assets/osleads-logo-dark.svg" download class="download-btn">Download Dark Logo (SVG)</a>
+            <a href="assets/osleads-design-system.css" download class="download-btn">Download Design System (CSS)</a>
+        </div>
+    </div>
+</body>
+
+</html>

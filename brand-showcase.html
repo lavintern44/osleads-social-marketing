@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OsLeads.ai - Brand Identity Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #F8FAFC;
+            color: #0F172A;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 80px;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            border-radius: 16px;
+        }
+
+        h1 {
+            font-size: 64px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+
+        h1 .osleads {
+            color: #FFFFFF;
+        }
+
+        h1 .ai {
+            color: #14B8A6;
+        }
+
+        .tagline {
+            color: #94A3B8;
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+        .section {
+            margin-bottom: 80px;
+            background: white;
+            padding: 48px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 32px;
+            color: #0F172A;
+        }
+
+        /* Logo Showcase */
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin-top: 32px;
+        }
+
+        .logo-item {
+            padding: 40px;
+            border: 2px solid #E2E8F0;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .logo-item:hover {
+            border-color: #2563EB;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .logo-item.dark {
+            background: #0F172A;
+        }
+
+        .logo-text {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .logo-text-light .osleads {
+            color: #0F172A;
+        }
+
+        .logo-text-light .ai {
+            color: #2563EB;
+        }
+
+        .logo-text-dark .osleads {
+            color: #FFFFFF;
+        }
+
+        .logo-text-dark .ai {
+            color: #14B8A6;
+        }
+
+        .logo-label {
+            margin-top: 16px;
+            font-size: 14px;
+            color: #64748B;
+            font-weight: 500;
+        }
+
+        .logo-item.dark .logo-label {
+            color: #94A3B8;
+        }
+
+        /* Color Palette */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .color-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .color-card:hover {
+            transform: scale(1.05);
+        }
+
+        .color-swatch {
+            height: 150px;
+            width: 100%;
+        }
+
+        .color-info {
+            padding: 16px;
+            background: white;
+        }
+
+        .color-name {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 4px;
+            color: #0F172A;
+        }
+
+        .color-hex {
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-size: 14px;
+            color: #64748B;
+        }
+
+        /* Typography */
+        .type-scale {
+            margin-top: 32px;
+        }
+
+        .type-item {
+            padding: 24px 0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .type-item:last-child {
+            border-bottom: none;
+        }
+
+        .type-example {
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .type-specs {
+            font-size: 14px;
+            color: #64748B;
+            font-family: 'Monaco', 'Courier New', monospace;
+        }
+
+        .display {
+            font-size: 64px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .h1 {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .h2 {
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .h3 {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .body {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .small {
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        /* Buttons */
+        .button-grid {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 32px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary {
+            background: #2563EB;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1D4ED8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #2563EB;
+            color: #2563EB;
+        }
+
+        .btn-secondary:hover {
+            background: #DBEAFE;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: #334155;
+        }
+
+        .btn-ghost:hover {
+            background: #F1F5F9;
+        }
+
+        /* Gradient Showcase */
+        .gradient-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .gradient-card {
+            height: 200px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .gradient-1 {
+            background: linear-gradient(135deg, #2563EB 0%, #14B8A6 100%);
+        }
+
+        .gradient-2 {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        }
+
+        .gradient-3 {
+            background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%);
+        }
+
+        /* Animation Demo */
+        .animation-grid {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+            margin-top: 32px;
+        }
+
+        .animation-card {
+            width: 200px;
+            height: 200px;
+            background: white;
+            border: 2px solid #E2E8F0;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #64748B;
+        }
+
+        .float-demo {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .pulse-demo {
+            animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .hover-demo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+            border-color: #2563EB;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>
+                <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+            </h1>
+            <p class="tagline">Brand Identity Design System</p>
+        </header>
+
+        <!-- Logo Variations -->
+        <div class="section">
+            <h2 class="section-title">Logo Variations</h2>
+            <div class="logo-grid">
+                <div class="logo-item">
+                    <div class="logo-text logo-text-light">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                    <p class="logo-label">Primary Logo - Light Background</p>
+                </div>
+                <div class="logo-item dark">
+                    <div class="logo-text logo-text-dark">
+                        <span class="osleads">OsLeads</span><span class="ai">.ai</span>
+                    </div>
+                    <p class="logo-label">Reversed Logo - Dark Background</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Palette -->
+        <div class="section">
+            <h2 class="section-title">Color Palette</h2>
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #2563EB;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Brand Blue</div>
+                        <div class="color-hex">#2563EB</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #0F172A;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Deep Navy</div>
+                        <div class="color-hex">#0F172A</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #14B8A6;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Cyan/Teal</div>
+                        <div class="color-hex">#14B8A6</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #F8FAFC;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Light Background</div>
+                        <div class="color-hex">#F8FAFC</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #475569;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Slate 600</div>
+                        <div class="color-hex">#475569</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #CBD5E1;"></div>
+                    <div class="color-info">
+                        <div class="color-name">Slate 300</div>
+                        <div class="color-hex">#CBD5E1</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Typography -->
+        <div class="section">
+            <h2 class="section-title">Typography Scale</h2>
+            <div class="type-scale">
+                <div class="type-item">
+                    <div class="type-example display">AI-Powered Solutions</div>
+                    <div class="type-specs">Display: 64px / 800 weight / -0.02em spacing</div>
+                </div>
+                <div class="type-item">
+                    <div class="type-example h1">Enterprise Development</div>
+                    <div class="type-specs">H1: 48px / 700 weight</div>
+                </div>
+                <div class="type-item">
+                    <div class="type-example h2">Innovative Technology</div>
+                    <div class="type-specs">H2: 36px / 700 weight</div>
+                </div>
+                <div class="type-item">
+                    <div class="type-example h3">Digital Transformation</div>
+                    <div class="type-specs">H3: 24px / 600 weight</div>
+                </div>
+                <div class="type-item">
+                    <div class="type-example body">We specialize in creating end-to-end enterprise solutions that help startups and businesses automate operations and scale using artificial intelligence.</div>
+                    <div class="type-specs">Body: 16px / 400 weight / 1.6 line-height</div>
+                </div>
+                <div class="type-item">
+                    <div class="type-example small">Built with enterprise-grade security and compliance</div>
+                    <div class="type-specs">Small: 14px / 400 weight</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="section">
+            <h2 class="section-title">Button Styles</h2>
+            <div class="button-grid">
+                <button class="btn btn-primary">Start Your Project</button>
+                <button class="btn btn-secondary">Learn More</button>
+                <button class="btn btn-ghost">Explore Services</button>
+            </div>
+        </div>
+
+        <!-- Gradients -->
+        <div class="section">
+            <h2 class="section-title">Brand Gradients</h2>
+            <div class="gradient-grid">
+                <div class="gradient-card gradient-1">
+                    Blue → Teal
+                </div>
+                <div class="gradient-card gradient-2">
+                    Navy → Slate
+                </div>
+                <div class="gradient-card gradient-3">
+                    Blue → Purple
+                </div>
+            </div>
+        </div>
+
+        <!-- Animations -->
+        <div class="section">
+            <h2 class="section-title">Micro-Animations</h2>
+            <div class="animation-grid">
+                <div class="animation-card float-demo">
+                    Float Effect
+                </div>
+                <div class="animation-card pulse-demo">
+                    Pulse Effect
+                </div>
+                <div class="animation-card hover-demo">
+                    Hover Me
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
