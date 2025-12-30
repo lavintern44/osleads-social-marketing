@@ -1,20 +1,10 @@
 {
     "version": 2,
     "name": "osleads-social-marketing",
-    "builds": [
+    "rewrites": [
         {
-            "src": "**/*",
-            "use": "@vercel/static"
-        }
-    ],
-    "routes": [
-        {
-            "src": "/",
-            "dest": "/services.html"
-        },
-        {
-            "src": "/(.*)",
-            "dest": "/$1"
+            "source": "/",
+            "destination": "/services.html"
         }
     ],
     "headers": [
