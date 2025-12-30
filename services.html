@@ -388,27 +388,143 @@
                 grid-template-columns: 1fr 1fr;
                 gap: 32px;
             }
+
+            .header {
+                padding: 40px 16px;
+            }
+
+            .main-content {
+                padding: 40px 16px;
+            }
+
+            .project-section {
+                margin-bottom: 40px;
+            }
+
+            .project-title {
+                font-size: 24px;
+            }
         }
 
         @media (max-width: 600px) {
             .logo {
-                font-size: 40px;
+                font-size: 32px;
+                letter-spacing: -1px;
             }
 
             .page-heading {
-                font-size: 24px;
+                font-size: 20px;
+                line-height: 1.4;
             }
 
             .footer-grid {
                 grid-template-columns: 1fr;
+                gap: 24px;
             }
 
+            /* 2 columns on mobile for images */
             .project-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .project-card {
+                border-radius: 8px;
             }
 
             .project-card img {
-                height: 200px;
+                height: auto;
+                aspect-ratio: 1 / 1;
+                object-fit: cover;
+                object-position: center top;
+            }
+
+            .project-title {
+                font-size: 20px;
+                padding-bottom: 8px;
+                margin-bottom: 16px;
+            }
+
+            .main-content {
+                padding: 24px 12px;
+            }
+
+            .project-section {
+                margin-bottom: 32px;
+            }
+
+            /* Lightbox mobile */
+            .lightbox {
+                padding: 16px;
+            }
+
+            .lightbox img {
+                max-width: 100%;
+                max-height: 85%;
+            }
+
+            .lightbox-close {
+                top: 10px;
+                right: 16px;
+                font-size: 32px;
+            }
+
+            /* Footer mobile */
+            .footer {
+                padding: 40px 16px 20px;
+            }
+
+            .footer-brand .footer-logo {
+                font-size: 28px;
+            }
+
+            .footer-tagline {
+                font-size: 14px;
+            }
+
+            /* Floating buttons mobile */
+            .whatsapp-btn,
+            .chat-btn {
+                width: 48px;
+                height: 48px;
+                bottom: 16px;
+            }
+
+            .whatsapp-btn {
+                left: 16px;
+            }
+
+            .chat-btn {
+                right: 16px;
+            }
+
+            .whatsapp-btn svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .chat-btn svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        /* Extra small screens */
+        @media (max-width: 380px) {
+            .logo {
+                font-size: 28px;
+            }
+
+            .page-heading {
+                font-size: 18px;
+            }
+
+            .project-grid {
+                gap: 8px;
+            }
+
+            .project-card img {
+                aspect-ratio: 4 / 5;
             }
         }
     </style>
